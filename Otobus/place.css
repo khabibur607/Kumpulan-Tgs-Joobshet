@@ -1,0 +1,56 @@
+.head {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "sidebar1 article sidebar2"
+    "footer footer footer";
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-gap: 10px;
+  padding: 0px;
+}
+
+header {
+  grid-area: header;
+  background-color: #003566;
+  text-align: center;
+  padding: 20px;
+}
+
+.sidebar1 {
+  grid-area: sidebar1;
+  background-color: #777777;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.sidebar2 {
+  grid-area: sidebar2;
+  background-color: #ffd60a;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+article {
+  grid-area: article;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+footer {
+  grid-area: footer;
+  background-color: #003566;
+  text-align: center;
+  color: white;
+  padding: 15px;
+}
+
+a {
+  color: #001d3d;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
